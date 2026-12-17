@@ -1,0 +1,1572 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Custom T-shirt printing, stitching, school uniforms, college T-shirts, corporate apparel and bulk clothing orders in Tamil Nadu.">
+<title>Sai Rakshan | Garments</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --orange:#f15b35;
+ --dark:#171717;
+ --cream:#f7f4ed;
+ --white:#fff;
+ --grey:#777;
+}
+
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+ background:var(--cream);
+ color:var(--dark);
+ font-family:'DM Sans',sans-serif;
+ overflow-x:hidden;
+}
+
+a{text-decoration:none;color:inherit}
+
+button,input,select,textarea{font:inherit}
+
+/* TOP RUNNING ANNOUNCEMENT */
+
+.topbar{
+ background:var(--orange);
+ color:white;
+ height:37px;
+ display:flex;
+ align-items:center;
+ overflow:hidden;
+ position:relative;
+ z-index:120;
+}
+
+.ticker{
+ display:flex;
+ width:max-content;
+ white-space:nowrap;
+ animation:ticker 32s linear infinite;
+}
+
+.ticker span{
+ font-size:12px;
+ font-weight:800;
+ letter-spacing:1px;
+ padding:0 25px;
+}
+
+@keyframes ticker{
+ from{transform:translateX(0)}
+ to{transform:translateX(-50%)}
+}
+
+/* NAVIGATION */
+
+nav{
+ position:sticky;
+ top:0;
+ z-index:100;
+ background:rgba(247,244,237,.96);
+ backdrop-filter:blur(15px);
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ padding:19px 7%;
+ border-bottom:1px solid #e6e2d9;
+}
+
+.logo{
+ font-family:Montserrat,sans-serif;
+ font-size:25px;
+ font-weight:900;
+ letter-spacing:-1.5px;
+}
+
+.logo span{color:var(--orange)}
+
+.logo small{
+ display:block;
+ font-family:'DM Sans',sans-serif;
+ font-size:8px;
+ letter-spacing:3px;
+ font-weight:700;
+ margin-top:2px;
+}
+
+.navlinks{
+ display:flex;
+ align-items:center;
+ gap:29px;
+}
+
+.navlinks a{
+ font-size:12px;
+ font-weight:800;
+ transition:.3s;
+}
+
+.navlinks a:hover{color:var(--orange)}
+
+.nav-cta{
+ background:var(--orange);
+ color:white;
+ padding:13px 23px;
+ font-size:12px;
+ font-weight:800;
+ border-radius:30px;
+ transition:.3s;
+}
+
+.nav-cta:hover{
+ background:var(--dark);
+ transform:translateY(-2px);
+}
+
+/* HERO SLIDER */
+
+.hero{
+ min-height:690px;
+ position:relative;
+ display:flex;
+ align-items:center;
+ overflow:hidden;
+ background:#111;
+ color:white;
+}
+
+.hero-slides{
+ position:absolute;
+ inset:0;
+}
+
+.hero-slide{
+ position:absolute;
+ inset:0;
+ background-size:cover;
+ background-position:center;
+ opacity:0;
+ transform:scale(1.08);
+ transition:opacity 1.2s ease,transform 6s ease;
+}
+
+.hero-slide.active{
+ opacity:1;
+ transform:scale(1);
+}
+
+.hero-overlay{
+ position:absolute;
+ inset:0;
+ background:linear-gradient(
+  90deg,
+  rgba(12,12,12,.95) 0%,
+  rgba(12,12,12,.77) 43%,
+  rgba(12,12,12,.15) 100%
+ );
+}
+
+.hero-content{
+ position:relative;
+ z-index:3;
+ padding:90px 8%;
+ max-width:780px;
+}
+
+.eyebrow{
+ color:#ff936f;
+ font-size:12px;
+ font-weight:800;
+ letter-spacing:4px;
+}
+
+.hero h1{
+ font-family:Montserrat,sans-serif;
+ font-size:clamp(48px,7.5vw,88px);
+ line-height:1.04;
+ font-weight:900;
+ letter-spacing:-5px;
+ margin:25px 0;
+}
+
+.hero h1 span{color:var(--orange)}
+
+.hero p{
+ color:#e0e0e0;
+ font-size:16px;
+ line-height:1.9;
+ max-width:510px;
+ margin-bottom:32px;
+}
+
+.hero-buttons{
+ display:flex;
+ flex-wrap:wrap;
+ gap:14px;
+}
+
+.btn-primary{
+ display:inline-block;
+ padding:16px 26px;
+ background:var(--orange);
+ color:white;
+ border-radius:35px;
+ font-size:12px;
+ font-weight:800;
+ transition:.3s;
+ border:none;
+}
+
+.btn-primary:hover{
+ background:white;
+ color:var(--dark);
+ transform:translateY(-3px);
+}
+
+.btn-outline{
+ display:inline-block;
+ border:1px solid #ffffff90;
+ color:white;
+ padding:15px 26px;
+ border-radius:35px;
+ font-size:12px;
+ font-weight:800;
+ transition:.3s;
+}
+
+.btn-outline:hover{
+ background:white;
+ color:var(--dark);
+}
+
+.hero-bottom{
+ position:absolute;
+ bottom:30px;
+ left:8%;
+ right:8%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ z-index:5;
+}
+
+.slider-controls{
+ display:flex;
+ gap:12px;
+ align-items:center;
+}
+
+.slider-controls button{
+ height:40px;
+ width:40px;
+ border-radius:50%;
+ background:transparent;
+ border:1px solid #ffffff80;
+ color:white;
+ cursor:pointer;
+ font-size:18px;
+}
+
+.slider-controls button:hover{
+ background:var(--orange);
+ border-color:var(--orange);
+}
+
+.slide-count{
+ font-size:12px;
+ letter-spacing:2px;
+ margin:0 8px;
+}
+
+.hero-note{
+ font-size:11px;
+ color:#ddd;
+ letter-spacing:2px;
+}
+
+/* MARQUEE */
+
+.marquee{
+ background:var(--dark);
+ color:white;
+ overflow:hidden;
+ padding:19px 0;
+ white-space:nowrap;
+}
+
+.marquee-track{
+ display:flex;
+ width:max-content;
+ animation:ticker 35s linear infinite;
+}
+
+.marquee span{
+ padding:0 30px;
+ font-size:14px;
+ font-weight:800;
+ letter-spacing:2px;
+}
+
+.marquee b{color:var(--orange)}
+
+/* COMMON SECTION */
+
+section{padding:90px 8%}
+
+.section-heading{
+ margin-bottom:45px;
+}
+
+.section-label{
+ color:var(--orange);
+ font-size:11px;
+ letter-spacing:3px;
+ font-weight:900;
+}
+
+.section-heading h2{
+ font-family:Montserrat,sans-serif;
+ font-size:clamp(32px,4vw,48px);
+ letter-spacing:-2px;
+ margin:13px 0;
+}
+
+.section-heading p{
+ color:var(--grey);
+ font-size:14px;
+ line-height:1.8;
+}
+
+.heading-flex{
+ display:flex;
+ justify-content:space-between;
+ align-items:end;
+ gap:25px;
+}
+
+.heading-flex p{max-width:370px}
+
+/* ABOUT */
+
+.about{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:65px;
+ align-items:center;
+}
+
+.about-images{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+ height:420px;
+}
+
+.about-images img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ border-radius:5px;
+}
+
+.about-images img:first-child{
+ margin-top:30px;
+ height:85%;
+}
+
+.about-images img:last-child{
+ height:85%;
+ margin-top:0;
+}
+
+.about-content h2{
+ font-family:Montserrat,sans-serif;
+ font-size:42px;
+ line-height:1.18;
+ letter-spacing:-2px;
+ margin:17px 0;
+}
+
+.about-content h2 span{color:var(--orange)}
+
+.about-content p{
+ color:#777;
+ line-height:1.9;
+ font-size:14px;
+ margin-bottom:17px;
+}
+
+.about-highlight{
+ display:flex;
+ gap:25px;
+ margin-top:25px;
+}
+
+.highlight-item strong{
+ display:block;
+ font-family:Montserrat,sans-serif;
+ font-size:22px;
+ color:var(--orange);
+}
+
+.highlight-item small{
+ color:#777;
+ font-size:11px;
+}
+
+/* SERVICES */
+
+.services{
+ background:#eae7df;
+}
+
+.service-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:17px;
+}
+
+.service-card{
+ background:#fff;
+ padding:30px;
+ border-radius:8px;
+ transition:.35s;
+ border:1px solid #e9e5dd;
+}
+
+.service-card:hover{
+ background:var(--dark);
+ color:white;
+ transform:translateY(-7px);
+}
+
+.service-icon{
+ width:53px;
+ height:53px;
+ display:grid;
+ place-items:center;
+ border-radius:50%;
+ background:#fff0e9;
+ color:var(--orange);
+ font-size:25px;
+ margin-bottom:24px;
+}
+
+.service-card h3{
+ font-family:Montserrat,sans-serif;
+ font-size:18px;
+ margin-bottom:12px;
+}
+
+.service-card p{
+ color:#888;
+ font-size:13px;
+ line-height:1.8;
+}
+
+/* PRODUCT COLLECTION */
+
+.products{background:var(--cream)}
+
+.product-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:22px;
+}
+
+.product-card{
+ overflow:hidden;
+ border-radius:7px;
+ cursor:pointer;
+}
+
+.product-image{
+ height:330px;
+ position:relative;
+ overflow:hidden;
+ background:#e4e0d7;
+}
+
+.product-image img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ transition:transform .6s;
+}
+
+.product-card:hover img{
+ transform:scale(1.09);
+}
+
+.product-tag{
+ position:absolute;
+ top:15px;
+ left:15px;
+ background:white;
+ padding:8px 13px;
+ border-radius:30px;
+ font-size:10px;
+ font-weight:900;
+}
+
+.product-info{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:17px 4px;
+}
+
+.product-info h3{
+ font-family:Montserrat,sans-serif;
+ font-size:15px;
+}
+
+.product-info span{
+ color:var(--orange);
+ font-size:11px;
+ font-weight:900;
+}
+
+/* SPECIAL CUSTOM SECTION */
+
+.custom-section{
+ background:var(--dark);
+ color:white;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ align-items:center;
+ gap:55px;
+}
+
+.custom-image{
+ height:400px;
+ overflow:hidden;
+ border-radius:8px;
+}
+
+.custom-image img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+}
+
+.custom-content h2{
+ font-family:Montserrat,sans-serif;
+ font-size:43px;
+ line-height:1.2;
+ letter-spacing:-2px;
+ margin:18px 0;
+}
+
+.custom-content h2 span{color:var(--orange)}
+
+.custom-content p{
+ color:#bbb;
+ line-height:1.9;
+ font-size:14px;
+ margin-bottom:25px;
+}
+
+.custom-list{
+ list-style:none;
+ margin-bottom:28px;
+}
+
+.custom-list li{
+ margin:13px 0;
+ color:#ddd;
+ font-size:14px;
+}
+
+.custom-list li::before{
+ content:"✓";
+ color:var(--orange);
+ font-weight:900;
+ margin-right:12px;
+}
+
+/* BULK BANNER */
+
+.bulk{
+ background:var(--orange);
+ color:white;
+ text-align:center;
+ padding:70px 8%;
+}
+
+.bulk h2{
+ font-family:Montserrat,sans-serif;
+ font-size:clamp(32px,5vw,58px);
+ letter-spacing:-3px;
+ margin:15px auto;
+ max-width:850px;
+}
+
+.bulk p{
+ max-width:650px;
+ line-height:1.9;
+ margin:0 auto 28px;
+ font-size:14px;
+ color:#fff1ec;
+}
+
+.bulk .btn-primary{
+ background:var(--dark);
+}
+
+.bulk .btn-primary:hover{
+ background:white;
+ color:var(--dark);
+}
+
+/* ORDER PROCESS */
+
+.process-grid{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:22px;
+}
+
+.process-card{
+ padding-top:20px;
+ border-top:3px solid var(--orange);
+}
+
+.process-card small{
+ color:var(--orange);
+ font-size:12px;
+ font-weight:900;
+ letter-spacing:2px;
+}
+
+.process-card h3{
+ font-family:Montserrat,sans-serif;
+ margin:18px 0 12px;
+ font-size:18px;
+}
+
+.process-card p{
+ color:#888;
+ line-height:1.8;
+ font-size:13px;
+}
+
+/* CONTACT */
+
+.contact{
+ background:#eae7df;
+}
+
+.contact-grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:55px;
+ align-items:start;
+}
+
+.contact-info h2{
+ font-family:Montserrat,sans-serif;
+ font-size:43px;
+ line-height:1.2;
+ letter-spacing:-2px;
+ margin:17px 0;
+}
+
+.contact-info>p{
+ color:#777;
+ font-size:14px;
+ line-height:1.9;
+ margin-bottom:28px;
+}
+
+.contact-detail{
+ padding:17px 0;
+ border-top:1px solid #d1cec6;
+ font-size:14px;
+}
+
+.contact-detail strong{color:var(--orange)}
+
+.contact-form{
+ background:white;
+ border-radius:10px;
+ padding:32px;
+ box-shadow:0 15px 40px #00000008;
+}
+
+.contact-form h3{
+ font-family:Montserrat,sans-serif;
+ font-size:23px;
+ margin-bottom:24px;
+}
+
+.form-row{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea{
+ width:100%;
+ padding:15px;
+ border:1px solid #e3e3e3;
+ background:#fafafa;
+ border-radius:5px;
+ margin-bottom:13px;
+ outline:none;
+ font-size:13px;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus{
+ border-color:var(--orange);
+}
+
+.contact-form textarea{
+ height:100px;
+ resize:vertical;
+}
+
+.contact-form button{
+ width:100%;
+ cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+ background:var(--dark);
+ color:white;
+ padding:60px 8% 25px;
+}
+
+.footer-main{
+ display:grid;
+ grid-template-columns:2fr 1fr 1fr;
+ gap:40px;
+ padding-bottom:40px;
+}
+
+.footer-main h4{
+ font-size:12px;
+ color:var(--orange);
+ letter-spacing:2px;
+ margin-bottom:18px;
+}
+
+.footer-main p{
+ color:#999;
+ line-height:2;
+ font-size:13px;
+}
+
+.footer-main a:hover{color:var(--orange)}
+
+.footer-bottom{
+ border-top:1px solid #333;
+ padding-top:23px;
+ display:flex;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:15px;
+ color:#888;
+ font-size:11px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+ position:fixed;
+ right:23px;
+ bottom:22px;
+ z-index:150;
+ background:#20c568;
+ color:white;
+ padding:15px 21px;
+ border-radius:40px;
+ font-size:13px;
+ font-weight:900;
+ box-shadow:0 5px 20px #0003;
+ transition:.3s;
+}
+
+.whatsapp:hover{transform:translateY(-4px)}
+
+/* SCROLL ANIMATION */
+
+.reveal{
+ opacity:0;
+ transform:translateY(25px);
+ transition:.8s ease;
+}
+
+.reveal.show{
+ opacity:1;
+ transform:translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+ .navlinks{gap:14px}
+ .navlinks a{font-size:10px}
+ .about{gap:30px}
+ .product-image{height:260px}
+ .process-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+@media(max-width:650px){
+
+ nav{
+  padding:15px 5%;
+  flex-wrap:wrap;
+ }
+
+ .logo{font-size:22px}
+
+ .navlinks{
+  order:3;
+  width:100%;
+  justify-content:center;
+  gap:16px;
+  padding-top:15px;
+ }
+
+ .navlinks a{font-size:10px}
+
+ .nav-cta{
+  font-size:10px;
+  padding:11px 15px;
+ }
+
+ .hero{min-height:650px}
+
+ .hero-content{padding:75px 7%}
+
+ .hero h1{
+  font-size:49px;
+  letter-spacing:-3px;
+ }
+
+ .hero p{font-size:14px}
+
+ .hero-bottom{
+  left:7%;
+  right:7%;
+ }
+
+ .hero-note{font-size:9px}
+
+ section{padding:65px 7%}
+
+ .heading-flex{
+  display:block;
+ }
+
+ .heading-flex p{margin-top:12px}
+
+ .about{grid-template-columns:1fr}
+
+ .about-images{height:300px}
+
+ .about-content h2{font-size:35px}
+
+ .service-grid{grid-template-columns:1fr 1fr}
+
+ .service-card{padding:20px}
+
+ .service-card h3{font-size:15px}
+
+ .product-grid{grid-template-columns:1fr 1fr}
+
+ .product-image{height:220px}
+
+ .product-info{
+  display:block;
+ }
+
+ .product-info h3{font-size:13px}
+
+ .product-info span{
+  display:block;
+  margin-top:7px;
+ }
+
+ .custom-section{grid-template-columns:1fr}
+
+ .custom-image{height:270px}
+
+ .custom-content h2{font-size:35px}
+
+ .process-grid{grid-template-columns:1fr 1fr}
+
+ .contact-grid{grid-template-columns:1fr}
+
+ .contact-info h2{font-size:35px}
+
+ .contact-form{padding:22px}
+
+ .form-row{grid-template-columns:1fr}
+
+ .footer-main{grid-template-columns:1fr 1fr}
+
+ .footer-main>div:first-child{grid-column:1/-1}
+
+ .footer-bottom{flex-direction:column}
+}
+
+@media(max-width:380px){
+ .service-grid,.product-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<!-- RUNNING TOP TEXT -->
+
+<div class="topbar">
+ <div class="ticker">
+  <span>✦ SCHOOL UNIFORMS</span>
+  <span>✦ COLLEGE T-SHIRTS</span>
+  <span>✦ CUSTOM PRINTING</span>
+  <span>✦ BULK ORDERS WELCOME</span>
+  <span>✦ STITCHING & EMBROIDERY</span>
+  <span>✦ TAMIL NADU</span>
+  <span>✦ பள்ளி மற்றும் கல்லூரி சீருடைகள்</span>
+  <span>✦ SCHOOL UNIFORMS</span>
+  <span>✦ COLLEGE T-SHIRTS</span>
+  <span>✦ CUSTOM PRINTING</span>
+  <span>✦ BULK ORDERS WELCOME</span>
+  <span>✦ STITCHING & EMBROIDERY</span>
+  <span>✦ TAMIL NADU</span>
+  <span>✦ பள்ளி மற்றும் கல்லூரி சீருடைகள்</span>
+ </div>
+</div>
+
+<!-- NAVIGATION -->
+
+<nav>
+ <a href="#home" class="logo">
+  SaiRakshan<span>Garments.</span>
+  <small>WEAR YOUR IDENTITY</small>
+ </a>
+
+ <div class="navlinks">
+  <a href="#home">HOME</a>
+  <a href="#about">ABOUT</a>
+  <a href="#services">SERVICES</a>
+  <a href="#products">COLLECTION</a>
+  <a href="#contact">CONTACT</a>
+ </div>
+
+ <a href="#contact" class="nav-cta">GET A QUOTE ↗</a>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+
+ <div class="hero-slides">
+
+  <div class="hero-slide active"
+  style="background-image:url('https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1800&q=90')"></div>
+
+  <div class="hero-slide"
+  style="background-image:url('https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=1800&q=90')"></div>
+
+  <div class="hero-slide"
+  style="background-image:url('https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1800&q=90')"></div>
+
+  <div class="hero-slide"
+  style="background-image:url('https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1800&q=90')"></div>
+
+ </div>
+
+ <div class="hero-overlay"></div>
+
+ <div class="hero-content">
+  <div class="eyebrow">CUSTOM APPAREL STUDIO • TAMIL NADU</div>
+
+  <h1>
+   PRINT.<br>
+   STITCH.<br>
+   <span>STAND OUT.</span>
+  </h1>
+
+  <p>
+   We bring your identity to life through custom
+   T-shirt printing, professional stitching and
+   quality apparel manufacturing for schools,
+   colleges, companies and more.
+  </p>
+
+  <div class="hero-buttons">
+   <a href="#products" class="btn-primary">EXPLORE COLLECTION ↗</a>
+   <a href="#contact" class="btn-outline">GET A QUOTE</a>
+  </div>
+ </div>
+
+ <div class="hero-bottom">
+  <div class="slider-controls">
+   <button onclick="changeSlide(-1)">←</button>
+   <span class="slide-count" id="slideCount">01 / 04</span>
+   <button onclick="changeSlide(1)">→</button>
+  </div>
+
+  <div class="hero-note">MADE FOR YOUR IDENTITY • TAMIL NADU</div>
+ </div>
+
+</header>
+
+<!-- RUNNING BRAND TEXT -->
+
+<div class="marquee">
+ <div class="marquee-track">
+  <span>PRINTING <b>✳</b></span>
+  <span>STITCHING <b>✳</b></span>
+  <span>EMBROIDERY <b>✳</b></span>
+  <span>SCHOOL UNIFORMS <b>✳</b></span>
+  <span>COLLEGE MERCHANDISE <b>✳</b></span>
+  <span>CORPORATE WEAR <b>✳</b></span>
+  <span>SPORTS JERSEYS <b>✳</b></span>
+  <span>PRINTING <b>✳</b></span>
+  <span>STITCHING <b>✳</b></span>
+  <span>EMBROIDERY <b>✳</b></span>
+  <span>SCHOOL UNIFORMS <b>✳</b></span>
+  <span>COLLEGE MERCHANDISE <b>✳</b></span>
+  <span>CORPORATE WEAR <b>✳</b></span>
+  <span>SPORTS JERSEYS <b>✳</b></span>
+ </div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+ <div class="about reveal">
+
+  <div class="about-images">
+   <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=700&q=85" alt="Clothing workshop">
+   <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=85" alt="Apparel collection">
+  </div>
+
+  <div class="about-content">
+   <div class="section-label">01 — ABOUT OUR BRAND</div>
+
+   <h2>More Than Just A <span>T-Shirt!</span></h2>
+
+   <p>
+    We are a custom apparel and clothing studio in Tamil Nadu,
+    specializing in T-shirt printing, professional stitching
+    and customized clothing solutions.
+   </p>
+
+   <p>
+    From school uniforms and college merchandise to corporate
+    clothing and sports jerseys, we help institutions and
+    businesses represent their identity through apparel.
+   </p>
+
+   <div class="about-highlight">
+    <div class="highlight-item">
+     <strong>01</strong>
+     <small>Custom Design</small>
+    </div>
+
+    <div class="highlight-item">
+     <strong>02</strong>
+     <small>Printing & Stitching</small>
+    </div>
+
+    <div class="highlight-item">
+     <strong>03</strong>
+     <small>Bulk Orders</small>
+    </div>
+   </div>
+  </div>
+
+ </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+ <div class="section-heading heading-flex reveal">
+  <div>
+   <div class="section-label">02 — WHAT WE OFFER</div>
+   <h2>Our Services.</h2>
+  </div>
+
+  <p>
+   Complete clothing and customization solutions
+   for individuals, institutions and organizations.
+  </p>
+ </div>
+
+ <div class="service-grid">
+
+  <div class="service-card reveal">
+   <div class="service-icon">✦</div>
+   <h3>T-Shirt Printing</h3>
+   <p>Custom logos, graphics, names, artwork and personalized printing.</p>
+  </div>
+
+  <div class="service-card reveal">
+   <div class="service-icon">✂</div>
+   <h3>Professional Stitching</h3>
+   <p>Customized garment production, sizing and finishing.</p>
+  </div>
+
+  <div class="service-card reveal">
+   <div class="service-icon">✺</div>
+   <h3>Embroidery</h3>
+   <p>Professional logo embroidery and clothing branding.</p>
+  </div>
+
+  <div class="service-card reveal">
+   <div class="service-icon">▣</div>
+   <h3>School & College Uniforms</h3>
+   <p>Institutional uniforms, department T-shirts and event clothing.</p>
+  </div>
+
+  <div class="service-card reveal">
+   <div class="service-icon">◈</div>
+   <h3>Bulk Manufacturing</h3>
+   <p>Large quantity apparel orders for schools, colleges and companies.</p>
+  </div>
+
+  <div class="service-card reveal">
+   <div class="service-icon">✎</div>
+   <h3>Custom Designing</h3>
+   <p>Creative concepts and personalized apparel designs.</p>
+  </div>
+
+ </div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+
+ <div class="section-heading heading-flex reveal">
+  <div>
+   <div class="section-label">03 — OUR COLLECTION</div>
+   <h2>Wear It Your Way.</h2>
+  </div>
+
+  <p>
+   From educational institutions to business organizations,
+   we create clothing for every identity.
+  </p>
+ </div>
+
+ <div class="product-grid">
+
+  <div class="product-card reveal">
+   <div class="product-image">
+    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=85" alt="School uniform apparel">
+    <span class="product-tag">01 / SCHOOL</span>
+   </div>
+   <div class="product-info">  
+    <h3>School Uniforms</h3>
+    <span>ENQUIRE ↗</span>
+   </div>
+  </div>
+
+  <div class="product-card reveal">
+   <div class="product-image">
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85" alt="College T-shirts">
+    <span class="product-tag">02 / COLLEGE</span>
+   </div>
+   <div class="product-info">
+    <h3>College T-Shirts</h3>
+    <span>ENQUIRE ↗</span>
+   </div>
+  </div>
+
+  <div class="product-card reveal">
+   <div class="product-image">
+    <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=800&q=85" alt="Corporate apparel">
+    <span class="product-tag">03 / BUSINESS</span>
+   </div>
+   <div class="product-info">
+    <h3>Corporate Wear</h3>
+    <span>ENQUIRE ↗</span>
+   </div>
+  </div>
+
+  <div class="product-card reveal">
+   <div class="product-image">
+    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=800&q=85" alt="Sports apparel">
+    <span class="product-tag">04 / SPORTS</span>
+   </div>
+   <div class="product-info">
+    <h3>Sports Jerseys</h3>
+    <span>ENQUIRE ↗</span>
+   </div>
+  </div>
+
+  <div class="product-card reveal">
+   <div class="product-image">
+    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=85" alt="Fashion apparel">
+    <span class="product-tag">05 / FASHION</span>
+   </div>
+   <div class="product-info">
+    <h3>Custom Fashion</h3>
+    <span>ENQUIRE ↗</span>
+   </div>
+  </div>
+
+  <div class="product-card reveal">
+   <div class="product-image">
+    <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=800&q=85" alt="Event apparel">
+    <span class="product-tag">06 / EVENTS</span>
+   </div>
+   <div class="product-info">
+    <h3>Event Merchandise</h3>
+    <span>ENQUIRE ↗</span>
+   </div>
+  </div>
+
+ </div>
+</section>
+
+<!-- CUSTOM APPAREL -->
+
+<section class="custom-section">
+
+ <div class="custom-image reveal">
+  <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1000&q=85" alt="Custom clothing production">
+ </div>
+
+ <div class="custom-content reveal">
+  <div class="section-label">04 — YOUR DESIGN. OUR CRAFT.</div>
+
+  <h2>Bring Your <span>Ideas To Life.</span></h2>
+
+  <p>
+   Have a unique design in mind? Want your college logo
+   printed on T-shirts? Need customized staff uniforms?
+   We help transform your requirements into wearable apparel.
+  </p>
+
+  <ul class="custom-list">
+   <li>Customized colours and fabric options</li>
+   <li>Logo, name and artwork printing</li>
+   <li>Multiple sizes and garment styles</li>
+   <li>Printing, stitching and embroidery</li>
+   <li>Institutional and bulk order support</li>
+  </ul>
+
+  <a href="#contact" class="btn-primary">START YOUR CUSTOM ORDER ↗</a>
+ </div>
+
+</section>
+
+<!-- BULK ORDERS -->
+
+<section class="bulk">
+ <div class="section-label" style="color:#fff">05 — BULK ORDER SPECIALISTS</div>
+
+ <h2>100 T-Shirts? 500? Or 1000+?</h2>
+
+ <p>
+  Planning a college symposium? Ordering school uniforms?
+  Need branded corporate clothing? We welcome bulk enquiries
+  from institutions, companies, sports teams and organizations.
+ </p>
+
+ <a href="#contact" class="btn-primary">REQUEST BULK QUOTATION ↗</a>
+</section>
+
+<!-- PROCESS -->
+
+<section>
+
+ <div class="section-heading reveal">
+  <div class="section-label">06 — HOW IT WORKS</div>
+  <h2>From Idea To Delivery.</h2>
+  <p>A simple process to bring your apparel requirements to life.</p>
+ </div>
+
+ <div class="process-grid">
+
+  <div class="process-card reveal">
+   <small>STEP 01</small>
+   <h3>Share Your Idea</h3>
+   <p>Tell us your product, quantity, design and requirements.</p>
+  </div>
+
+  <div class="process-card reveal">
+   <small>STEP 02</small>
+   <h3>Design & Quotation</h3>
+   <p>Discuss the design, fabric options, sizes and pricing.</p>
+  </div>
+
+  <div class="process-card reveal">
+   <small>STEP 03</small>
+   <h3>Production</h3>
+   <p>Printing and stitching based on the approved specifications.</p>
+  </div>
+
+  <div class="process-card reveal">
+   <small>STEP 04</small>
+   <h3>Quality & Delivery</h3>
+   <p>Quality checking and delivery according to the agreed schedule.</p>
+  </div>
+
+ </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+ <div class="contact-grid">
+
+  <div class="contact-info reveal">
+   <div class="section-label">07 — GET IN TOUCH</div>
+
+   <h2>Let's Create Something Amazing Together!</h2>
+
+   <p>
+    Get in touch with us for custom orders, institutional
+    uniforms, college merchandise, corporate clothing
+    and bulk quotations.
+   </p>
+
+   <div class="contact-detail">
+    <strong>☎ PHONE</strong><br>
+    +91 9751226343<br>
+    +91 6380949096
+   </div>
+
+   <div class="contact-detail">
+    <strong>✉ EMAIL</strong><br>
+    ssaravanan41088@gmail.com<br>
+    rajaveni15031989@gmail.com
+   </div>
+
+   <div class="contact-detail">
+    <strong>⌖ LOCATION</strong><br>
+    No.1/75, Mariyamman Kovil Street, V.Parangani Post, Vanur T.k, Villupuram D.T, Tamil Nadu, India - 605 1 
+   </div>
+
+   <div class="contact-detail">
+    <strong>◷ WORKING DAYS</strong><br>
+    Monday – Saturday
+   </div>
+  </div>
+
+  <form class="contact-form reveal" id="orderForm">
+
+   <h3>Request A Quotation.</h3>
+
+   <div class="form-row">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="tel" id="phone" placeholder="Mobile Number" required>
+   </div>
+
+   <select id="category" required>
+    <option value="">Select Your Requirement</option>
+    <option>School Uniforms</option>
+    <option>College T-Shirts</option>
+    <option>Corporate Uniforms</option>
+    <option>Sports Jerseys</option>
+    <option>Custom T-Shirt Printing</option>
+    <option>Stitching & Embroidery</option>
+    <option>Event Merchandise</option>
+    <option>Other</option>
+   </select>
+
+   <div class="form-row">
+    <input type="number" id="quantity" placeholder="Quantity" min="1" required>
+
+    <select id="location" required>
+     <option value="">Delivery Location</option>
+     <option>Within Tamil Nadu</option>
+     <option>Outside Tamil Nadu</option>
+     <option>Local Pickup</option>
+    </select>
+   </div>
+
+   <textarea id="message" placeholder="Describe your design, fabric, sizes or other requirements..."></textarea>
+
+   <button type="submit" class="btn-primary">
+    SEND ENQUIRY ON WHATSAPP ↗
+   </button>
+
+  </form>
+
+ </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+ <div class="footer-main">
+
+  <div>
+   <a href="#home" class="logo">
+    SaiRakshan<span>Garments.</span>
+    <small style="color:#aaa">WEAR YOUR IDENTITY</small>
+   </a>
+
+   <p>
+    Custom apparel. Creative identity.<br>
+    Printing, stitching and clothing solutions<br>
+    for Tamil Nadu and beyond.
+   </p>
+  </div>
+
+  <div>
+   <h4>QUICK LINKS</h4>
+   <p>
+    <a href="#home">Home</a><br>
+    <a href="#about">About Us</a><br>
+    <a href="#services">Services</a><br>
+    <a href="#products">Collections</a><br>
+    <a href="#contact">Contact</a>
+   </p>
+  </div>
+
+  <div>
+   <h4>OUR SPECIALITIES</h4>
+   <p>
+    School Uniforms<br>
+    College T-Shirts<br>
+    Corporate Apparel<br>
+    Sports Jerseys<br>
+    Custom Printing & Stitching
+   </p>
+  </div>
+
+ </div>
+
+ <div class="footer-bottom">
+  <p>© 2026 SaiRakshanGarments. ALL RIGHTS RESERVED.
+  </p>
+  <p>Website Developed by <a href="https://aravindvctech.vercel.app/" style="color: yellowgreen;">Aravind VC Tech</a></p>
+  
+ </div>
+
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+
+<a class="whatsapp"
+ href="https://wa.me/919751226343"
+ target="_blank"
+ rel="noopener">
+ ☎&nbsp; 
+</a>
+
+<script>
+
+/* HERO SLIDER */
+
+let currentSlide=0;
+
+const slides=document.querySelectorAll(".hero-slide");
+const slideCount=document.getElementById("slideCount");
+
+function showSlide(index){
+
+ slides.forEach(slide=>slide.classList.remove("active"));
+
+ currentSlide=(index+slides.length)%slides.length;
+
+ slides[currentSlide].classList.add("active");
+
+ slideCount.textContent=
+ "0"+(currentSlide+1)+" / 0"+slides.length;
+}
+
+function changeSlide(direction){
+ showSlide(currentSlide+direction);
+}
+
+let sliderTimer=setInterval(()=>{
+ showSlide(currentSlide+1);
+},5000);
+
+// Pause when tab is hidden
+document.addEventListener("visibilitychange",()=>{
+ if(document.hidden){
+  clearInterval(sliderTimer);
+ }else{
+  clearInterval(sliderTimer);
+  sliderTimer=setInterval(()=>{
+   showSlide(currentSlide+1);
+  },5000);
+ }
+});
+
+/* SCROLL REVEAL */
+
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("show");
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(el=>{
+ observer.observe(el);
+});
+
+/* WHATSAPP ORDER ENQUIRY */
+
+const whatsappNumber="919751226343";
+
+document.getElementById("orderForm").addEventListener("submit",function(e){
+
+ e.preventDefault();
+
+ const name=document.getElementById("name").value.trim();
+ const phone=document.getElementById("phone").value.trim();
+ const category=document.getElementById("category").value;
+ const quantity=document.getElementById("quantity").value;
+ const location=document.getElementById("location").value;
+ const message=document.getElementById("message").value.trim();
+
+ const enquiry=
+`NEW APPAREL ENQUIRY
+
+Name: ${name}
+Phone: ${phone}
+Product: ${category}
+Quantity: ${quantity}
+Delivery: ${location}
+Requirements: ${message}
+
+I would like to know the pricing and details.`;
+
+ const url=
+ "https://wa.me/"+whatsappNumber+
+ "?text="+encodeURIComponent(enquiry);
+
+ window.open(url,"_blank");
+
+});
+
+</script>
+
+</body>
+</html>
